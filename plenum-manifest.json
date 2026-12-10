@@ -1,0 +1,239 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://ecopunk.org/entity/taxa/vanessa-kershawi",
+  "slug": "vanessa-kershawi",
+  "title": "Australian Painted Lady",
+  "source_repo": "eco-intent",
+  "asset_class": "fauna",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -0.02245,
+      0.0,
+      -0.009
+    ],
+    "aabb_max_m": [
+      0.02245,
+      0.01882,
+      0.01294
+    ],
+    "bounding_sphere_m": 0.03367,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/vanessa-kershawi-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/vanessa-kershawi.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "capsule",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=fauna",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/vanessa-kershawi-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "kinematic_articulated",
+      "mass_kg": 0.00015,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_fauna",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 36.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 24,
+      "root_joint_index": 0
+    },
+    "ik_targets": [
+      {
+        "id": "ik_tarsus_ground",
+        "mode": "terrain_plant"
+      },
+      {
+        "id": "ik_proboscis_or_rostrum",
+        "mode": "two_bone"
+      }
+    ],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "RestFoldedWings",
+      "clips": {
+        "RestFoldedWings": {
+          "duration_s": 1.2,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "TripodWalkGait": {
+          "duration_s": 1.2,
+          "looping": true,
+          "stride_m": 0.02
+        },
+        "FlutterTakeoffAndHover": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "FlowerNectarFeed": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_flower_nectar_visit",
+        "shape": "sphere",
+        "radius_m": 6.0,
+        "kind": "trigger_flower_nectar_visit"
+      },
+      {
+        "id": "trigger_dusk_summer_chorus",
+        "shape": "sphere",
+        "radius_m": 6.0,
+        "kind": "trigger_dusk_summer_chorus"
+      },
+      {
+        "id": "trigger_approach_flutter_yield",
+        "shape": "sphere",
+        "radius_m": 2.5,
+        "kind": "trigger_approach_flutter_yield"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "ecopunk:InspectableSpecimen",
+        "max_concurrent": 4,
+        "preconditions": []
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/vanessa-kershawi-albedo.png",
+      "normal": "dist/vanessa-kershawi-normal.png",
+      "orm": "dist/vanessa-kershawi-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.primary",
+          "entry": "dist/vanessa-kershawi-cue.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/vanessa-kershawi-field.emf",
+      "m64_entry": "dist/vanessa-kershawi-substrate.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/taxon.q42"
+    },
+    "geometry_note": "Small salmon wings, black apical tips, and pale spots."
+  }
+}

@@ -1,0 +1,26 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+
+<https://ecopunk.org/entity/taxa/vanessa-kershawi> a bio:HexapodInsect ;
+    dct:title "Australian Painted Lady" ;
+    bio:binomial "Vanessa kershawi" ;
+    bio:vernacular "Australian painted lady" ;
+    bio:order "Lepidoptera" ;
+    bio:family "Nymphalidae" ;
+    bio:metamorphosis "holometabolous" ;
+    bio:bodyLengthM 0.01800 ;
+    bio:wingspanM 0.04800 ;
+    bio:adultMassKg 0.00015000 ;
+    bio:rangeNote "south-east Australian public range. Coarse public centroid only, not a residential coordinate." ;
+    bio:pivot "base_centered_ground_contact" ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/vanessa-kershawi#twin-family> .
+
+<https://ecopunk.org/entity/taxa/vanessa-kershawi#twin-family> a twin:TwinFamilyManifest ;
+    twin:stage <https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-egg> , <https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-larva-nymph> , <https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-pupa> , <https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-adult> ;
+    twin:note "Holometabolous pupa is stage 2 between larva and adult." .
+
+<https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-egg> a twin:LifeStage ; twin:stageName "Egg" ; twin:stageIndex 0 .
+<https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-larva-nymph> a twin:LifeStage ; twin:stageName "Larva-Nymph" ; twin:stageIndex 1 .
+<https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-pupa> a twin:LifeStage ; twin:stageName "Pupa" ; twin:stageIndex 2 .
+<https://ecopunk.org/entity/taxa/vanessa-kershawi#stage-adult> a twin:LifeStage ; twin:stageName "Adult" ; twin:stageIndex 3 .

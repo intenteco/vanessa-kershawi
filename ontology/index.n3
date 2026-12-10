@@ -1,0 +1,7 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://ecopunk.org/entity/taxa/vanessa-kershawi> a bio:HexapodInsect ;
+    rdfs:label "Australian Painted Lady" ;
+    bio:primaryGeometry "dist/vanessa-kershawi-pbr.10d" ;
+    bio:actuation "source/actuation.vibe" .

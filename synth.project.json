@@ -1,0 +1,14 @@
+{
+  "schema": "synth.project/v2",
+  "name": "vanessa-kershawi",
+  "domain": "biosphere",
+  "asset_kind": "fauna",
+  "asset_class": "hexapod",
+  "work_packet": "TW-16",
+  "entity_iri": "https://ecopunk.org/entity/taxa/vanessa-kershawi",
+  "entry_source": "source/vanessa-kershawi.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "thin_film_nm": 0.0
+}

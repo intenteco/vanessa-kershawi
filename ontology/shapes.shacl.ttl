@@ -1,0 +1,16 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:NodeShape ;
+    sh:targetClass bio:HexapodInsect ;
+    sh:property [
+        sh:path bio:binomial ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+    ] ;
+    sh:property [
+        sh:path bio:wingspanM ;
+        sh:minCount 1 ;
+        sh:datatype xsd:decimal ;
+    ] .

@@ -1,0 +1,17 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "subject_id": "urn:qualia:asset:vanessa-kershawi",
+  "work_packet": "TW-16",
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null,
+  "non_violent": true,
+  "open_obligations": [
+    "Human visual review of previews remains open until an implementer reads the PNG files.",
+    "No natural-person identifier is asserted.",
+    "Adult display pose is diagnostic; RestFoldedWings is the authored clip, not a second species."
+  ],
+  "title": "Australian Painted Lady",
+  "binomial": "Vanessa kershawi",
+  "geometry_note": "Small salmon wings, black apical tips, and pale spots."
+}
