@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/vanessa-kershawi-pbr.10d"
   gtop_q42: "dist/vanessa-kershawi-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:45e34be171c6b45811b9b71f3c22c24857e774130737d49260d15835246f34c6"
+  pre_upgrade_sha256: "45e34be171c6b45811b9b71f3c22c24857e774130737d49260d15835246f34c6"
